@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Contact Us | QISCET Reach Out</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <nav class="navbar" id="navbar">
+  <div class="logo">
+   <a href="index.html">
+    <h2>QIS<span>CET</span></h2>
+   </a>
+  </div>
+  <ul class="nav-links">
+   <li><a href="index.html">Home</a></li>
+   <li><a href="about.html">About</a></li>
+   <li><a href="academics.html">Academics</a></li>
+   <li><a href="placements.html">Placements</a></li>
+   <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <div class="auth-btns">
+   <a href="signin.html" class="btn btn-signin">Sign In</a>
+   <a href="signup.html" class="btn btn-signup">Sign Up</a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+ </nav>
+
+ <section class="section-padding"
+  style="background: var(--bg-light); border-bottom: 1px solid var(--text-light); margin-top: 80px;">
+  <div class="container text-center">
+   <h1 class="section-title">Get In Touch</h1>
+   <p class="section-subtitle">Whether you're a prospective student or an industry partner, we're here to answer your
+    questions.</p>
+  </div>
+ </section>
+
+ <main class="container" style="margin-top: 5rem; margin-bottom: 5rem;">
+  <div class="contact-wrapper">
+   <div class="contact-info-card">
+    <h2 style="color: white; margin-bottom: 2rem;">Contact Details</h2>
+
+    <div class="info-item">
+     <h4>College Address</h4>
+     <p>QIS College of Engineering and Technology, <br> Vengamukkapalem (V), Ongole-523272, <br> Prakasam Dist., Andhra
+      Pradesh.</p>
+    </div>
+
+    <div class="info-item">
+     <h4>Phone Number</h4>
+     <p>Office: +91 8592 123456 <br> Admissions: +91 9876 543210</p>
+    </div>
+
+    <div class="info-item">
+     <h4>Email Address</h4>
+     <p>General: info@qiscet.edu <br> Admissions: principal@qiscet.edu</p>
+    </div>
+
+    <div class="info-item">
+     <h4>Office Hours</h4>
+     <p>Monday - Saturday: 9:00 AM - 5:00 PM <br> Sunday: Closed</p>
+    </div>
+   </div>
+
+   <div class="contact-form">
+    <h2 style="color: var(--primary); margin-bottom: 2.5rem;">Send a Message</h2>
+    <form id="contactForm">
+     <div class="form-row">
+      <div class="form-group">
+       <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Full Name</label>
+       <input type="text" class="input-field" id="contactName" required placeholder="Ex: John Doe">
+      </div>
+      <div class="form-group">
+       <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email Address</label>
+       <input type="email" class="input-field" id="contactEmail" required placeholder="Ex: john@email.com">
+      </div>
+     </div>
+     <div class="form-group" style="margin-bottom: 1.5rem;">
+      <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Subject</label>
+      <select class="input-field">
+       <option>General Inquiry</option>
+       <option>Admission Related</option>
+       <option>Industry Collaboration</option>
+       <option>Alumni Inquiry</option>
+      </select>
+     </div>
+     <div class="form-group" style="margin-bottom: 2rem;">
+      <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your Message</label>
+      <textarea class="input-field" style="height: 150px; resize: none;" id="contactMessage" required
+       placeholder="Explain your inquiry..."></textarea>
+     </div>
+     <button type="submit" class="btn btn-signup" style="width: 100%; padding: 1rem;">Send Inquiry</button>
+    </form>
+   </div>
+  </div>
+ </main>
+
+ <footer>
+  <div class="container">
+   <div class="footer-grid">
+    <div class="footer-col">
+     <div class="logo">
+      <h2 style="color: white; margin-bottom: 1rem;">QIS<span>CET</span></h2>
+     </div>
+     <p style="color: var(--text-muted); font-size: 0.9rem;">Empowering minds since 2001. Leading the way in engineering
+      excellence and innovation.</p>
+    </div>
+    <!-- Reuse footer columns -->
+    <div class="footer-col">
+     <h4>Quick Links</h4>
+     <ul class="footer-links">
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="academics.html">Departments</a></li>
+      <li><a href="placements.html">Placements</a></li>
+     </ul>
+    </div>
+   </div>
+  </div>
+ </footer>
+
+ <script src="script.js"></script>
+ <script>
+  document.getElementById('contactForm').addEventListener('submit', (e) => {
+   e.preventDefault();
+   const name = document.getElementById('contactName').value;
+   const email = document.getElementById('contactEmail').value;
+   const message = document.getElementById('contactMessage').value;
+
+   if (name && email && message) {
+    alert(`Thank you, ${name}! Your inquiry has been sent successfully.`);
+    e.target.reset();
+   }
+  });
+ </script>
+</body>
+
+</html>
